@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frontend</title>
+  </head>
+  <body>
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.write('<div style="padding: 50px; font-family: sans-serif; text-align: center; color: black; background: white; height: 100vh;"><h1>⚠️ You cannot open this file directly.</h1><p>Please go back to the main "Sudoku Solver" folder and double-click the <b>start.bat</b> file to run the application.</p></div>');
+      }
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
